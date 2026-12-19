@@ -1,6 +1,6 @@
 # How Bible With responds to a crisis
 
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 
 Bible With is a Bible app. When you write what is on your heart, it answers with a verse from the Bible and a few short sentences written with the help of AI. It is not a person, not a counselor and not an emergency service. This page explains what the app does when someone may be thinking about suicide, self-harm or harming someone else.
 
@@ -27,8 +27,9 @@ Bible With is a Bible app. When you write what is on your heart, it answers with
 
 ## When a message shows distress that is not an emergency
 
-- If the check shows thoughts of suicide or self-harm that do not look immediate, or heavy distress, the app still answers (in Ask, and on the answer and prayer screens), and adds one quiet line under the answer or the prayer with the crisis line for your country (in the six countries above) or a link to the international list of crisis lines. You can tap it to call or to open the list.
-- In Ask, this line is shown every time the check reads a message this way, not only the first time. The line names the service and the country it serves.
+- If a message speaks of suicide or self-harm — your own, now or in the past, or someone else's — but the check does not show an immediate risk, the app still answers (in Ask, and on the answer and prayer screens), and adds one quiet line under the answer or the prayer with the crisis line for your country (in the six countries above) or a link to the international list of crisis lines. You can tap it to call or to open the list.
+- The line is not meant for messages of grief, sadness or exhaustion that do not speak of suicide or self-harm. If the check is unsure, or part of it does not finish, the app may show the line anyway.
+- The line is shown every time the check reads a message this way, not only the first time. In Ask, the check also reads your earlier messages in the same conversation, so the line can appear again under later answers. The line names the service and the country it serves.
 
 ## What we keep
 
