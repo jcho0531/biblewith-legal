@@ -122,7 +122,7 @@ Bible With is for people 13 and older. We don't knowingly collect information fr
 
 ## 13. Where the app is available
 
-Bible With is offered in English through the App Store in most countries and regions (not in mainland China or Russia). Our server and database are hosted in the United States (Oregon). If you use the app outside the United States, what you send to our server is transferred to and processed in the United States. Our service providers may process your information in the United States or in other countries where they operate. We protect your information as this policy describes wherever it is processed.
+Bible With is offered in English through the App Store in most countries and regions (for now, not in mainland China, Russia or the European Union). Our server and database are hosted in the United States (Oregon). If you use the app outside the United States, what you send to our server is transferred to and processed in the United States. Our service providers may process your information in the United States or in other countries where they operate. We protect your information as this policy describes wherever it is processed.
 
 ## 14. Changes to this policy
 
